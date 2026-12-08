@@ -175,8 +175,7 @@
                   aria-pressed="false"
                 >
                   <i class="bi bi-hand-index-thumb"></i>
-                  Señas LSA
-                  <i class="bi bi-exclamation-triangle-fill"></i>
+                  Diccionario LSA
                 </button>
 
                 <button
@@ -187,7 +186,6 @@
                 >
                   <i class="bi bi-bar-chart"></i>
                   Reportes
-                  <i class="bi bi-exclamation-triangle-fill"></i>
                 </button>
 
                 <button
@@ -198,7 +196,6 @@
                 >
                   <i class="bi bi-gear"></i>
                   Configuración
-                  <i class="bi bi-exclamation-triangle-fill"></i>
                 </button>
               </nav>
 
@@ -1388,48 +1385,194 @@
                 </div>
               </section>
 
-              <!-- SEÑAS LSA -->
+
+              <!-- DICCIONARIO EN LSA -->
               <section class="admin-panel" data-panel="senas" hidden>
                 <div class="manual-panel-header">
                   <span class="manual-panel-number">08</span>
                   <div>
                     <span class="manual-panel-eyebrow">ACCESIBILIDAD</span>
-                    <h2>Señas LSA</h2>
+                    <h2>Diccionario en LSA</h2>
                   </div>
                 </div>
 
-                <div class="admin-construction-card">
-                  <div class="admin-construction-icon">
-                    <i class="bi bi-cone-striped"></i>
+                <div class="admin-intro">
+                  <p>
+                    El Diccionario en LSA permite administrar palabras y sus
+                    representaciones visuales en Lengua de Señas Argentina. Desde
+                    esta sección se pueden incorporar nuevos registros, editar los
+                    existentes y controlar su publicación en el sitio.
+                  </p>
+                </div>
+
+                <div class="admin-notice admin-notice-warning">
+                  <i class="bi bi-exclamation-triangle"></i>
+                  <p>
+                    <strong>Sección con funcionalidades pendientes.</strong>
+                    El módulo cuenta con herramientas de gestión y carga de contenido,
+                    pero su integración y funcionamiento todavía se encuentran en
+                    desarrollo. Algunas funcionalidades pueden requerir ajustes antes
+                    de estar completamente disponibles en el sitio.
+                  </p>
+                </div>
+
+                <div class="admin-info-block">
+                  <h3>1. Administración del diccionario</h3>
+                  <p>
+                    La pantalla principal presenta el listado de palabras registradas.
+                    Desde allí se pueden <strong>crear</strong> nuevas palabras,
+                    <strong>buscar</strong> registros existentes, <strong>editar</strong>
+                    su información y <strong>eliminar</strong> aquellos que ya no
+                    sean necesarios.
+                  </p>
+
+                  <div class="manual-screenshot-section">
+                    <img
+                      src="/assets/img/capturas/diccionario-admin.png"
+                      alt="Panel de administración del Diccionario en LSA"
+                      class="manual-screenshot"
+                    />
+                    <span class="manual-screenshot-caption">
+                      Panel de administración del Diccionario en LSA.
+                    </span>
+                  </div>
+                </div>
+
+                <div class="admin-info-block">
+                  <h3>2. Carga de imágenes y animaciones</h3>
+                  <p>
+                    Cada palabra debe tener asociado un recurso visual. Actualmente,
+                    se admiten los siguientes formatos:
+                  </p>
+
+                  <ul class="admin-detail-list">
+                    <li><strong>PNG:</strong> imágenes con o sin transparencia.</li>
+                    <li><strong>JPG y JPEG:</strong> imágenes estáticas.</li>
+                    <li><strong>WebP:</strong> imágenes estáticas.</li>
+                    <li><strong>GIF:</strong> archivos animados.</li>
+                  </ul>
+
+                  <div class="admin-notice admin-notice-info">
+                    <i class="bi bi-info-circle"></i>
+                    <p>
+                      El tamaño máximo permitido por archivo es de <strong>12 MB</strong>.
+                      Los archivos originales se conservan, incluidos los GIF animados.
+                    </p>
                   </div>
 
-                  <span class="admin-construction-label">
-                    En construcción
-                  </span>
+                  <h4>Configuración de los fotogramas</h4>
+                  <p>
+                    Al cargar el recurso visual, se deben completar los parámetros
+                    que determinan cómo se interpreta y reproduce el contenido:
+                  </p>
 
-                  <h3>Esta sección todavía no está disponible</h3>
+                  <ul class="admin-detail-list">
+                    <li>
+                      <strong>Columnas:</strong> cantidad de divisiones horizontales
+                      de la imagen.
+                    </li>
+                    <li>
+                      <strong>Filas:</strong> cantidad de divisiones verticales.
+                    </li>
+                    <li>
+                      <strong>Fotogramas:</strong> cantidad de imágenes que componen
+                      la secuencia.
+                    </li>
+                    <li>
+                      <strong>Fotogramas por segundo (FPS):</strong> velocidad de
+                      reproducción de la animación.
+                    </li>
+                  </ul>
 
                   <p>
-                    El módulo de Señas LSA forma parte de una iniciativa
-                    orientada a incorporar Lengua de Señas Argentina en
-                    diferentes espacios de la plataforma y mejorar la
-                    accesibilidad de sus contenidos.
+                    Para una imagen estática, los valores de columnas, filas y
+                    fotogramas deben establecerse en <strong>1</strong>. Si se utiliza
+                    una hoja de sprites, se deben indicar las divisiones reales de
+                    la imagen y la cantidad de fotogramas que contiene.
                   </p>
 
                   <p>
-                    Aunque cuenta con una estructura inicial de gestión, la
-                    información todavía no se encuentra integrada con las demás
-                    secciones del sistema ni disponible para su utilización en
-                    el sitio.
+                    Los fotogramas se interpretan de izquierda a derecha y de arriba
+                    abajo. La cantidad de fotogramas no puede superar el producto
+                    entre columnas y filas.
                   </p>
+
+                  <div class="admin-notice admin-notice-warning">
+                    <i class="bi bi-rulers"></i>
+                    <p>
+                      <strong>Importante:</strong> cada dimensión de la imagen
+                      (ancho y alto) admite un máximo de 1024 píxeles. Antes de cargar
+                      un archivo, verificá sus dimensiones y que la distribución de
+                      los fotogramas coincida con los valores configurados.
+                    </p>
+                  </div>
+
+                  <p>
+                    El formulario incluye una vista previa para comprobar cómo se
+                    reproduce el recurso antes de guardar los cambios.
+                  </p>
+                </div>
+
+                <div class="admin-info-block">
+                  <h3>3. Estados y publicación</h3>
+                  <p>
+                    Cada registro puede encontrarse en alguno de los siguientes estados:
+                  </p>
+
+                  <ul class="admin-detail-list">
+                    <li>
+                      <strong>Pendiente de revisión:</strong> la palabra todavía
+                      no fue validada.
+                    </li>
+                    <li>
+                      <strong>Revisada, oculta:</strong> la palabra fue validada,
+                      pero no está publicada.
+                    </li>
+                    <li>
+                      <strong>Publicada:</strong> la palabra fue validada y está
+                      habilitada para mostrarse en el sitio.
+                    </li>
+                  </ul>
+
+                  <p>
+                    La opción <strong>Publicar en el sitio</strong> permite activar
+                    o desactivar la publicación de una palabra. Sin embargo,
+                    la publicación efectiva también depende de que el registro
+                    se encuentre validado.
+                  </p>
+                </div>
+
+                <div class="admin-info-block">
+                  <h3>4. Reportes y consulta del diccionario</h3>
+                  <p>
+                    La sección incorpora herramientas complementarias para consultar
+                    y documentar los registros:
+                  </p>
+
+                  <ul class="admin-detail-list">
+                    <li>
+                      <strong>Vista previa:</strong> permite observar la representación
+                      visual de una palabra.
+                    </li>
+                    <li>
+                      <strong>Reporte PDF:</strong> genera un documento con las palabras,
+                      su estado y los datos principales de sus animaciones.
+                    </li>
+                    <li>
+                      <strong>Ver diccionario:</strong> permite acceder a la sección
+                      correspondiente dentro de Materiales.
+                    </li>
+                  </ul>
                 </div>
 
                 <div class="admin-notice admin-notice-info">
                   <i class="bi bi-universal-access"></i>
                   <p>
-                    El objetivo de esta iniciativa es avanzar hacia una
-                    plataforma con contenidos más accesibles para la comunidad
-                    sorda.
+                    El propósito del Diccionario en LSA es contribuir a la
+                    accesibilidad de la plataforma mediante la incorporación
+                    progresiva de representaciones en Lengua de Señas Argentina.
+                    Su desarrollo continuará ampliándose a medida que se completen
+                    las funcionalidades pendientes.
                   </p>
                 </div>
               </section>
